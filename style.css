@@ -1,0 +1,45 @@
+/* Elyas Abdullah Alghamdi - 2336000 - CPIT-405 Lab 3 */
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+/* Task 1: class + descendant selector */
+.image-preview {
+  display: inline-block;
+  background-color: gray;
+  padding: 40px 80px;
+}
+
+.image-preview img {
+  width: 100px;
+  background-color: white;
+  border-style: solid;
+  border-width: 30px;
+  border-top-color: skyblue;
+  border-right-color: lightpink;
+  border-bottom-color: lightgreen;
+  border-left-color: #ffefd5;
+}
+
+/* Answer table */
+.answers {
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.answers th,
+.answers td {
+  border: 1px solid #999;
+  padding: 6px 12px;
+  color: black;
+}
+
+/* Keep the explanation text black (not affected by the span rules) */
+.why, .why * { color: black; }
+
+/* Responsive */
+@media (max-width: 600px) {
+  .image-preview { padding: 20px; }
+  .image-preview img { width: 70px; border-width: 20px; }
+}
